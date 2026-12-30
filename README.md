@@ -4,6 +4,16 @@
 
 > The page presents a roastery called Bara Roastery. Photographs are from Unsplash, and no order or payment is processed on the page.
 
+## Preview
+
+![toasterly cover](assets/cover.png)
+
+| | |
+|---|---|
+| ![Hero](assets/previews/preview-1.png) | ![This week's shelf](assets/previews/preview-2.png) |
+| ![Process steps](assets/previews/preview-3.png) | ![Roast profile](assets/previews/preview-4.png) |
+| ![Roast log](assets/previews/preview-5.png) | ![Subscription](assets/previews/preview-6.png) |
+
 ## Features
 
 - Hero with the latest batch, roast date and temperature
