@@ -30,3 +30,5 @@ TanStack Start, React, TypeScript, Tailwind CSS, GSAP.
 ## Source
 
 The code is in a private repository.
+
+[Watch the demo video](assets/demo.mp4)
